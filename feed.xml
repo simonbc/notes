@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing notes</title><subtitle>Just making shit up</subtitle>
+  <link href="/notes/feed.xml" rel="self"/>
+  <link href="/notes/"/>
+  <id>/notes/</id>
+  <updated>2026-06-10T00:00:00Z</updated>
+  <entry>
+    <title>Hello World</title>
+    <link href="/notes/posts/2026-06-10-hello-world/"/>
+    <updated>2026-06-10T00:00:00Z</updated>
+    <id>/notes/posts/2026-06-10-hello-world/</id>
+    <content type="html"><p>Write your post.</p>
+</content>
+  </entry>
+</feed>
